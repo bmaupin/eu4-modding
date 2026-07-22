@@ -15,13 +15,13 @@
    - Give yourself gold
 
      ```
-     cash 5000
+     cash
      ```
 
    - Give yourself power points
 
      ```
-     powerpoints 1000
+     powerpoints
      ```
 
      ⓘ This gives 1000 points of administrative, diplomatic, and military power. To see these, click on the crest in the top left and click the first tab (Court). The bottom of the panel shows power points. See here for what it's used for: https://eu4.paradoxwikis.com/Monarch_power
@@ -29,7 +29,7 @@
    - Add manpower
 
      ```
-     manpower 5000
+     manpower
      ```
 
 1. Get the country code
@@ -66,7 +66,10 @@
 
 To colonise uncolonised land:
 
-1. Give yourself a colonist, e.g.
+1. Look at top of screen to see if you have any colonists
+   - There are 4 people icons just left of top centre; colonist is one of them
+
+1. If needed, give yourself a colonist, e.g.
 
    ```
    add_colonist A28
@@ -75,6 +78,18 @@ To colonise uncolonised land:
 1. Click the uncolonised province > _Send_
 
    ⓘ The game only allows a limited number of colonists (e.g. 2), so it may say there are no colonists available
+
+#### Send missionary
+
+1. Give yourself a missionary, e.g.
+
+   ```
+   add_missionary A28
+   ```
+
+1. Open Production Interface (b) > _Send Missionary_
+
+1. Click button by the province you wish to send to
 
 #### Stability
 
