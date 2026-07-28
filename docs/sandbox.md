@@ -67,7 +67,7 @@
 To colonise uncolonised land:
 
 1. Look at top of screen to see if you have any colonists
-   - There are 4 people icons just left of top centre; colonist is one of them
+   - There are 4 people icons (envoys) just left of top centre; colonist is one of them
 
 1. If needed, give yourself a colonist, e.g.
 
